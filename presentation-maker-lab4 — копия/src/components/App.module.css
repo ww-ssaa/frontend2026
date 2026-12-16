@@ -1,0 +1,19 @@
+
+.app {
+  min-height: 100vh;
+  padding: 24px;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: bold;
+}

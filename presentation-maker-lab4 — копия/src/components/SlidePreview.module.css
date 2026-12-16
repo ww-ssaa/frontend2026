@@ -1,0 +1,14 @@
+
+.preview {
+  position: relative;
+  width: 600px;
+  height: 350px;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  user-select: none;
+}

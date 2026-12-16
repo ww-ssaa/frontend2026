@@ -1,0 +1,86 @@
+
+.properties {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+}
+
+.textSettings {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #f9fafb;
+}
+
+.textSettings h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.select,
+.fontSizeInput {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.fontSizeControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fontSizeControls button {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.fontSizeControls button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.fontSizeInput {
+  width: 75px;
+}
+
+.colorInput {
+  width: 55px;
+  height: 35px;
+  padding: 2px;
+  border: 1px solid #d1d5db;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
